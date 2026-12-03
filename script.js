@@ -1,3 +1,9 @@
+// Verwijder een eventueel achtergebleven product uit oudere versies van de catalogus.
+document.querySelectorAll('.product-select').forEach(card => {
+  const name = (card.dataset.product || card.querySelector('h4')?.textContent || '').trim();
+  if (name.toLowerCase() === 'oppo watch x') card.remove();
+});
+
 const menuButton = document.querySelector('.menu-button');
 const nav = document.querySelector('.nav');
 const panels = document.querySelectorAll('.page-panel');
