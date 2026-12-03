@@ -241,6 +241,7 @@ const paymentLinks = {
   "Apple Watch SE 3": "https://nl.penworldwide.org/buybuttons/nl01114/btn/f1545e15-2cdf-4106-bc89-a17a40035369/",
   "Apple Watch Ultra 3": "https://nl.penworldwide.org/buybuttons/nl01114/btn/51a93688-53b3-45ef-b70e-b097d2736efe/",
   "Galaxy Watch 8": "https://nl.penworldwide.org/buybuttons/nl01114/btn/277d818d-8faa-4748-8b8a-86939215f521/",
+  "Galaxy Watch 9": "https://nl.penworldwide.org/buybuttons/nl01114/btn/a6710a38-f46d-4253-a260-bdb2440ed341/",
   "iPhone 15 screenprotector": "https://nl.penworldwide.org/buybuttons/nl01114/btn/fab860d3-6b52-4e90-bc0c-0683bdb0656d/",
   "iPhone 16 screenprotector": "https://nl.penworldwide.org/buybuttons/nl01114/btn/800ee841-e1f6-4b4d-ab4c-199178a83f35/",
   "iPhone 17 screenprotector": "https://nl.penworldwide.org/buybuttons/nl01114/btn/01939b8f-0903-4536-985e-3efccfdf84a8/",
